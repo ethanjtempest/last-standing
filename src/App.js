@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 const PL_TEAMS = [
   "Arsenal","Aston Villa","Bournemouth","Brentford","Brighton",
@@ -57,7 +57,7 @@ export default function App() {
   const [adminInput, setAdminInput] = useState("");
   const [adminError, setAdminError] = useState("");
   const [selectedPlayer, setSelectedPlayer] = useState(null);
-  const [playerName, setPlayerName] = useState("");
+
   const [notification, setNotification] = useState(null);
   const [activeTab, setActiveTab] = useState("fixtures");
   const [newPlayerName, setNewPlayerName] = useState("");
